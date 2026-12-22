@@ -5,7 +5,7 @@
 [![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-purple)](https://pandas.pydata.org/)
 [![Status](https://img.shields.io/badge/Project-Learning%20%26%20Implementation-brightgreen)]()
 
-## 📌 Project Overview
+## Project Overview
 
 Missing values are a common problem in real-world datasets. Choosing an appropriate imputation technique is important because the way missing values are handled can influence the quality of data analysis and machine learning models.
 
@@ -15,7 +15,7 @@ Unlike simple statistical methods such as mean or median imputation, Iterative I
 
 The project uses the **50 Startups dataset** to explore missing-value handling, model-based estimation, and the effect of imputation on numerical data.
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Understand the concept and working mechanism of Iterative Imputation.
 - Explore how predictive models can estimate missing values.
@@ -25,7 +25,7 @@ The project uses the **50 Startups dataset** to explore missing-value handling, 
 - Understand the differences between Iterative Imputation and simpler imputation techniques.
 - Learn preprocessing considerations when preparing data for machine learning.
 
-## 📂 Repository Structure
+## Repository Structure
 
 ```text
 Iterative-Imputer/
@@ -35,7 +35,7 @@ Iterative-Imputer/
 └── README.md
 ```
 
-## 📊 Dataset Description
+## Dataset Description
 
 **Dataset:** `50_Startups.csv`
 
@@ -53,7 +53,7 @@ The dataset provides an opportunity to explore relationships between numerical b
 
 **Important:** `IterativeImputer` is designed for numerical data. Categorical columns, such as `State`, need suitable encoding or separate preprocessing before they can be included in a numerical imputation workflow.
 
-## 🧠 What Is Iterative Imputation?
+## What Is Iterative Imputation?
 
 Iterative Imputation is a multivariate imputation technique that estimates missing values using relationships among multiple features.
 
@@ -71,7 +71,7 @@ An iterative imputation approach can use the available values in other features 
 
 The estimates are updated over multiple rounds until the stopping condition is reached or the maximum number of iterations is completed.
 
-## ⚙️ How Iterative Imputer Works
+## How Iterative Imputer Works
 
 The general process can be understood through the following steps:
 
@@ -115,7 +115,7 @@ Imputed Dataset
 
 </details>
 
-## 📖 Concepts Covered
+## Concepts Covered
 
 - Missing Value Analysis
 - Univariate and Multivariate Imputation
@@ -128,7 +128,7 @@ Imputed Dataset
 - Scikit-learn Imputation Techniques
 - Data Leakage Prevention
 
-## 🛠️ Technologies and Libraries
+## Technologies and Libraries
 
 | Technology | Purpose |
 |---|---|
@@ -139,7 +139,7 @@ Imputed Dataset
 | Matplotlib | Data visualization |
 | Seaborn | Statistical visualization |
 
-## 🚀 Installation and Setup
+## Installation and Setup
 
 ### 1. Clone the repository
 
@@ -180,7 +180,7 @@ jupyter notebook
 
 Open `Iterative-Imputer.ipynb` to explore the implementation.
 
-## 💻 Implementation Guide
+## Implementation Guide
 
 The following example illustrates the general Scikit-learn workflow. It is a reference implementation, not a claim that every parameter or code cell is identical to the notebook.
 
@@ -242,7 +242,7 @@ print(imputed_df.isnull().sum())
 
 The resulting dataset can be inspected to verify that the selected numerical features no longer contain missing values.
 
-## ⚖️ Important Parameters of IterativeImputer
+## Important Parameters of IterativeImputer
 
 | Parameter | Description |
 |---|---|
@@ -257,7 +257,7 @@ The resulting dataset can be inspected to verify that the selected numerical fea
 
 By default, Scikit-learn uses `BayesianRidge` as the estimator. Other suitable estimators can also be selected depending on the dataset and the problem.
 
-## 📊 Iterative Imputation vs. Traditional Imputation
+## Iterative Imputation vs. Traditional Imputation
 
 | Aspect | Mean/Median Imputation | Iterative Imputation |
 |---|---|---|
@@ -270,7 +270,7 @@ By default, Scikit-learn uses `BayesianRidge` as the estimator. Other suitable e
 
 Neither technique is universally better. The appropriate method should be selected based on the dataset and validated using a suitable evaluation strategy.
 
-## 🔍 Key Observations
+## Key Observations
 
 - Iterative Imputation uses information from other features to estimate missing entries.
 - Its estimates depend on the predictive estimator and the relationships present in the data.
@@ -279,7 +279,7 @@ Neither technique is universally better. The appropriate method should be select
 - The imputed values are estimates, not necessarily the original missing values.
 - Distribution changes should be checked before using the transformed data for further analysis.
 
-## ⚠️ Limitations and Considerations
+## Limitations and Considerations
 
 - **Computational Cost:** Repeated model fitting can be slower than mean or median imputation.
 - **Model Assumptions:** The quality of imputation depends on the selected estimator and its assumptions.
@@ -289,7 +289,7 @@ Neither technique is universally better. The appropriate method should be select
 - **Convergence:** The algorithm may reach its maximum iteration limit without satisfying the convergence tolerance.
 - **Uncertainty:** Standard Iterative Imputation generally returns point estimates and does not automatically account for all uncertainty in missing values.
 
-## ✅ Best Practices
+## Best Practices
 
 1. Analyze missing-value percentages and patterns before selecting an imputation method.
 2. Select appropriate numerical features for the imputation process.
@@ -300,7 +300,7 @@ Neither technique is universally better. The appropriate method should be select
 7. Compare different imputation strategies using suitable evaluation metrics.
 8. Inspect feature distributions before and after imputation.
 
-## 🏁 Conclusion
+## Conclusion
 
 Iterative Imputation is an important model-based technique for handling missing numerical values in machine learning datasets.
 
