@@ -310,12 +310,6 @@ However, its effectiveness depends on the quality of the data, the estimator, an
 
 This project provides a practical introduction to Iterative Imputation using Python, Pandas, and Scikit-learn.
 
-## 🔗 Repository
-
-Explore the complete implementation and dataset:
-
-**[Iterative Imputer – GitHub Repository](https://github.com/mani787060/Iterative-Imputer)**
-
 ## 👨‍💻 Author
 
 **Mani Ratan**
